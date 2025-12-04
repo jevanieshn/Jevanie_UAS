@@ -1,0 +1,156 @@
+:root {
+    /* COLOR PALETTE */
+    --navy: #000080;
+    --primary-color: #0d6efd;
+    --text-color: #ffffff;
+    --dark-text-color: #000000;
+    --about-bg-1: #ffffff;
+    --about-bg-2: #f0f4ff;
+    --card-bg: #62adf8;
+    --navbar-bg: rgba(135, 205, 255, 0.85);
+    --footer-bg: rgba(135, 205, 255, 0.85);
+    --highlight-color: #ffd700;
+    --hero-text-color: #ffffff;
+    --box-shadow-light: rgba(255, 255, 255, 0.4);
+    --box-shadow-dark: rgba(0, 0, 0, 0.3);
+    --bg-content-light: #0b2043;
+}
+
+/* Body & Background */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    background: url('background2.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    color: var(--text-color);
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--hero-text-color);
+}
+
+/* About Box */
+.about-box {
+    background: linear-gradient(135deg, var(--about-bg-1), var(--about-bg-2));
+    box-shadow: 0 10px 30px var(--box-shadow-dark);
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: var(--dark-text-color);
+}
+
+.about-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px var(--box-shadow-dark);
+}
+
+/* Skills List */
+.skills-list li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+
+/* Progress Bars */
+.progress {
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    font-size: 0.85rem;
+    line-height: 20px;
+    font-weight: 600;
+}
+
+/* Section Titles */
+.section-title {
+    font-weight: 800;
+    font-size: 2.5rem;
+    color: var(--text-color);
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background-color: var(--primary-color);
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid;
+    box-shadow: 0 0 20px var(--box-shadow-light), 0 0 10px var(--box-shadow-dark);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons */
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #66a3ff;
+    border-color: #042961;
+    transform: translateY(-2px);
+}
+
+/* Footer */                   
+footer {
+    background-color: var(--footer-bg);
+    color: var(--text-color);
+}
+
+.social-icons a:hover {
+    color: var(--highlight-color) !important;
+}
+
+.bg-content-light {
+    background-color: var(--bg-content-light);
+    color: var(--dark-text-color);
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: var(--dark-text-color);
+    text-align: jut;
+    overflow: hidden; 
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px var(--box-shadow-dark);
+}
+
+.card-body {
+    background-color: var(--card-bg);
+}
